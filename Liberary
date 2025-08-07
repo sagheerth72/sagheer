@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VideoScribe Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>VideoScribe Library</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#library">Library</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+    <main>
+        <section id="library">
+            <h2>Video Library</h2>
+            <div class="video-list">
+                <div class="video-item">
+                    <iframe width="320" height="180" src="https://www.youtube.com/embed/VIDEO_ID1" frameborder="0" allowfullscreen></iframe>
+                    <p>Video Title 1</p>
+                </div>
+                <div class="video-item">
+                    <iframe width="320" height="180" src="https://www.youtube.com/embed/VIDEO_ID2" frameborder="0" allowfullscreen></iframe>
+                    <p>Video Title 2</p>
+                </div>
+                <!-- Naye videos yahan add karen -->
+            </div>
+        </section>
+        <section id="about">
+            <h2>About</h2>
+            <p>This is a simple library of VideoScribe tutorials and resources.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 VideoScribe Library</p>
+    </footer>
+</body>
+</html>
